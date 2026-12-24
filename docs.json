@@ -1,0 +1,11 @@
+{
+ "$schema": "https://docs.page/schema.json",
+ "name": "US Open Data Guides: United States (400 pages — Aptologia)",
+ "description": "400 open US housing, income & demographic data pages (Aptologia, CC BY 4.0)",
+ "social": {
+  "github": "elbroker/aptologia-guias-united-states-ff9b1"
+ },
+ "seo": {
+  "noindex": false
+ }
+}
